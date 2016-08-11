@@ -5,10 +5,22 @@ Ampelsystem im Wartezimmer für die nicht Einhaltung der Termine.
 Zum Beispiel: grün = Termin wird eingehalten, gelb = leichte Verspätung, rot = Notfall! Es kann etwas länger dauern als geplant
 
 ## Feature 2
+Benachrichtigungsmöglichkeiten für Kunden. Terminerinnerung wird dem Kunden per E-Mail oder SMS zwei oder drei Tage vorher verschickt. 
+
+Kunde hat die Möglichkeit den Termin anzunehmen oder abzulehnen. Dies wurde natürlich zu Problem führen. 
+1) Was ist, wenn der Kunde kein Smartphone oder E-Mail hat?
+2) Was ist, wenn der Kunde nicht auf die Terminanfrage antwortet?
+usw.
 
 ## Feature 3
+Kunden die im System mit der Telefonnummer hinterlegt sind und anrufen, sollten ggf. auf dem Display der Arzthelfern erscheinen, bevor die den Anruf entgegen nehmen. Dadurch würde man direkt die Möglichkeit haben mit einem "klick" die Informationen für diesen Kunden aufzurufen. Des Weiteren würde man ganz anders in das Gespräch gehen, da man die Information hat und sich sicher ist. 
 
 ## Feature 4
+Man sollte außerdem Report-Möglichkeiten bieten, wo der Arzt sich Statistiken erstellen kann. 
+z.B.
+Wie viele Patienten haben einen Krankenschein bekommen (diese Woche oder im Mai)
+Wie viele Patienten hatten eine nur eine Erkältung?
+Habe ich hauptsächlich jugendliche oder alte Patienten behandelt in den letzten Wochen oder Monaten...?
 
 ## Feature 5
 
