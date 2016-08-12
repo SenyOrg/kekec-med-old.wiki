@@ -28,5 +28,16 @@ Dem Kunden nach der Behandlung eine "Gute Besserung und schön das Sie da waren"
 
 ## Feature 6
 
+## Feature 7
+
+## Feature 8
+
+## Feature 9
+
+## Feature 10
+
+## Feature 11
+
+## Feature 12
 
 ## ...
