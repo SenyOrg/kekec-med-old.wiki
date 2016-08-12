@@ -23,6 +23,7 @@ Wie viele Patienten hatten eine nur eine Erkältung?
 Habe ich hauptsächlich jugendliche oder alte Patienten behandelt in den letzten Wochen oder Monaten...?
 
 ## Feature 5
+Dem Kunden nach der Behandlung eine "Gute Besserung und schön das Sie da waren" Nachricht zukommen lassen!?!?!
 
 
 ## Feature 6
