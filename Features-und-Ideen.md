@@ -49,7 +49,7 @@ Was können wir besser machen
 usw. 
 
 ## Feature 11
-Patienten die sich beim Empfang angemeldet haben und bei "längerer Wartezeit" nach Hause >gelaufen< sind könnte man eine App für machen die Einsicht auf den Monitor beim Arzt eine sehr beschränkte sicht haben schauen können wie viele Leute noch vor ihm sind. Dies wäre natürlich eine Funktion für VIP-Kunden.
+Patienten die sich beim Empfang angemeldet haben und bei "längerer Wartezeit" nach Hause >gegangen< sind, könnte man eine App einrichte, die Einsicht auf den Monitor im Wartezimmer ermöglicht. Aber eine sehr beschränkte Sicht. Damit der Patient schauen kann, wie viele Leute noch vor ihm sind. Dies wäre natürlich eine Funktion für VIP-Kunden.
 
 ## Feature 12
 
