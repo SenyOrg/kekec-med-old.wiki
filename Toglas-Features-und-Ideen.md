@@ -31,6 +31,7 @@ Module als Add-Ons für spezielle Fachrichtungen. Frauenarzt, Hausarzt, Ohrenarz
 Hier hätten man die Möglichkeit, die Module als Erweiterung zu verkaufen.
 
 ## Feature 7
+Eine integrierte Faktura für die Mitarbeiter und eine schöne Urlaubsplanung.
 
 ## Feature 8
 
