@@ -37,7 +37,7 @@ Eine integrierte Faktura für die Mitarbeiter und eine schöne Urlaubsplanung.
 Patient bekommt nach eine Überweisung, z.B. zum Proktologen, vom Hausarzt eine E-Mail mit guten Proktologen-Adressen zugeschickt. In der Mail sollten die Ärzte mit: Adresse, Telefon und eine direkte Verbindung zu Google Maps haben, damit die mit einem "Touch" sich navigieren lassen können.
 
 ## Feature 9
-Für Ärzte die Rechnungen schreiben eine Buchhaltungs-Schnittstelle zur Verfügung stellen. (z.B. Datev,StarMoney oder wie auch immer) Also soll für eingehende und ausgehende Rechnungen dienen. 
+Für Ärzte die Rechnungen schreiben benötigen evlt. eine Buchhaltungs-Schnittstelle. (z.B. Datev,StarMoney oder wie auch immer) Also dies sollte für eingehende und ausgehende Rechnungen dienen. 
 
 ## Feature 10
 
