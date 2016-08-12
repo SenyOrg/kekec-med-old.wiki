@@ -40,6 +40,13 @@ Patient bekommt nach eine Überweisung, z.B. zum Proktologen, vom Hausarzt eine 
 Für Ärzte die Rechnungen schreiben benötigen evlt. eine Buchhaltungs-Schnittstelle. (z.B. Datev,StarMoney oder wie auch immer) Also dies sollte für eingehende und ausgehende Rechnungen dienen. 
 
 ## Feature 10
+Umfragefunktion. Nachdem der Kunde die Praxis verlassen hat folgt automatisiert eine E-Mail. 
+Wie es denn war?
+Wie er es fand?
+Wie war das Personal.
+Hat der Arzt Ihn gut beraten?
+Was können wir besser machen
+usw. 
 
 ## Feature 11
 
