@@ -34,6 +34,7 @@ Hier hätten man die Möglichkeit, die Module als Erweiterung zu verkaufen.
 Eine integrierte Faktura für die Mitarbeiter und eine schöne Urlaubsplanung.
 
 ## Feature 8
+Patient bekommt nach eine Überweisung, z.B. zum Proktologen, vom Hausarzt eine E-Mail mit guten Proktologen-Adressen zugeschickt. In der Mail sollten die Ärzte mit: Adresse, Telefon und eine direkte Verbindung zu Google Maps haben, damit die mit einem "Touch" sich navigieren lassen können.
 
 ## Feature 9
 
