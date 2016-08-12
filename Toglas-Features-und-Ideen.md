@@ -27,6 +27,8 @@ Dem Kunden nach der Behandlung eine "Gute Besserung und schön das Sie da waren"
 
 
 ## Feature 6
+Module als Add-Ons für spezielle Fachrichtungen. Frauenarzt, Hausarzt, Ohrenarzt usw.
+Hier hätten man die Möglichkeit, die Module als Erweiterung zu verkaufen.
 
 ## Feature 7
 
