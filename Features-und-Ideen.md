@@ -53,6 +53,8 @@ Patienten die sich beim Empfang angemeldet haben und bei "längerer Wartezeit" n
 
 ## Feature 12
 
+Chat-Messages sollen eine Möglichkeit bieten beliebige Objekte direkt zu verlinken. Dazu kann in den Nachrichten ein Markup verwendet werden. Beispielsweise ein Hash(#). Dadurch aktiviert sich die Suche für Objekte im Nachrichtenbereich und es kann direkt eines gesucht und referenziert werden.
+
 ## Feature 13
 
 ## Feature 14
