@@ -6,8 +6,10 @@ Dieses Wiki befindet sich in der Entstehungsphase und lediglich als √úbergangsl√
 
 ## Maintainer
 
-Tolga Kekec <tkekec@kekecmed.com>
-Selcuk Kekec <skekec@kekecmed.com>
+Dieses Projekt wird geplant und entwickelt von:
+
+* Tolga Kekec <tkekec@kekecmed.com>
+* Selcuk Kekec <skekec@kekecmed.com>
 
 
 
